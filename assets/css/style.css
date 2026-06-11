@@ -1,0 +1,305 @@
+:root {
+  --purple-dark: #340B6E;
+  --purple-accent: #6B00E4;
+  --magenta: #810871;
+  --lavender-bg: #F5F0FA;
+  --footer-dark: #1A1131;
+  --pink: #FF2476;
+  --light-purple: #BD7BED;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1A1131;
+  background: #e9e6ef;
+}
+
+.page {
+  max-width: 850px;
+  margin: 0 auto;
+  background: #ffffff;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Header */
+.header {
+  background: var(--purple-dark);
+  padding: 32px 40px;
+  color: #ffffff;
+}
+
+.header img.logo {
+  height: 48px;
+  margin-bottom: 24px;
+}
+
+.header h1 {
+  font-size: 28px;
+  letter-spacing: 1px;
+  margin: 0 0 10px;
+}
+
+.header p.tagline {
+  font-style: italic;
+  color: var(--light-purple);
+  font-size: 15px;
+  margin: 0;
+}
+
+/* Intro */
+.intro {
+  padding: 24px 40px 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.intro b {
+  font-weight: bold;
+}
+
+.intro .accent-purple {
+  color: var(--purple-accent);
+  font-weight: bold;
+}
+
+.intro .accent-magenta {
+  color: var(--magenta);
+  font-weight: bold;
+}
+
+/* Two-column cards */
+.cards {
+  display: flex;
+  margin: 24px 40px 0;
+  gap: 0;
+}
+
+.card {
+  flex: 1;
+}
+
+.card-header {
+  padding: 12px 16px;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+
+.card-header.purple {
+  background: var(--purple-accent);
+}
+
+.card-header.magenta {
+  background: var(--magenta);
+}
+
+.card-body {
+  background: var(--lavender-bg);
+  padding: 16px;
+  font-size: 12px;
+  line-height: 1.6;
+  height: 130px;
+}
+
+.card-body p {
+  margin: 0 0 10px;
+}
+
+.card-body strong {
+  font-weight: bold;
+}
+
+.card:first-child .card-header,
+.card:first-child .card-body {
+  margin-right: 0;
+}
+
+.card + .card .card-header,
+.card + .card .card-body {
+  margin-left: 6px;
+}
+
+/* Section headings */
+.section {
+  padding: 28px 40px 0;
+}
+
+.section h2 {
+  color: var(--purple-dark);
+  font-size: 16px;
+  letter-spacing: 1px;
+  margin: 0 0 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--light-purple);
+}
+
+.section.no-rule h2 {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* How it works */
+.steps {
+  display: flex;
+  gap: 24px;
+  padding: 0 40px 8px;
+}
+
+.step {
+  flex: 1;
+}
+
+.step .num {
+  color: var(--pink);
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.step h3 {
+  color: var(--purple-dark);
+  font-size: 13px;
+  margin: 0 0 6px;
+}
+
+.step p {
+  font-size: 11px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Why partner */
+.benefits {
+  padding: 0 40px;
+  list-style: none;
+  margin: 0;
+}
+
+.benefits li {
+  font-size: 12px;
+  line-height: 1.7;
+  margin-bottom: 8px;
+  padding-left: 18px;
+  position: relative;
+}
+
+.benefits li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 5px;
+  width: 8px;
+  height: 8px;
+  background: var(--pink);
+}
+
+.benefits strong {
+  color: var(--purple-dark);
+}
+
+/* Ideal referral partners */
+.ideal {
+  background: var(--lavender-bg);
+  margin: 28px 40px 0;
+  padding: 16px 40px;
+  text-align: center;
+}
+
+.ideal h2 {
+  color: var(--purple-dark);
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin: 0 0 10px;
+}
+
+.ideal p {
+  font-size: 12px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Footer / CTA */
+.footer {
+  background: var(--footer-dark);
+  margin-top: 28px;
+  padding: 24px 40px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.footer h2 {
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+
+.footer .contact {
+  font-size: 13px;
+}
+
+.footer a {
+  color: var(--pink);
+  text-decoration: none;
+}
+
+.footer .sep {
+  color: #8c8a99;
+  margin: 0 8px;
+}
+
+.footer a.site {
+  color: var(--light-purple);
+}
+
+.spacer {
+  height: 28px;
+}
+
+/* Kit landing page */
+.kit {
+  padding: 48px 40px;
+}
+
+.kit h1 {
+  color: var(--purple-dark);
+}
+
+.kit ul {
+  font-size: 15px;
+  line-height: 2;
+}
+
+.kit a {
+  color: var(--purple-accent);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.kit a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .cards, .steps {
+    flex-direction: column;
+  }
+  .card + .card .card-header,
+  .card + .card .card-body {
+    margin-left: 0;
+    margin-top: 6px;
+  }
+  .header, .intro, .section, .footer, .ideal, .benefits, .steps, .cards {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .ideal {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+}
